@@ -10,16 +10,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun MessagesScreen() {
-    PlaceholderScreen("Messages Screen")
-}
-
-@Composable
-fun ProfileScreen() {
-    PlaceholderScreen("Profile & Settings")
-}
-
-@Composable
 fun PlaceholderScreen(name: String) {
     Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         Text(text = name, color = Color.White, fontSize = 24.sp)
