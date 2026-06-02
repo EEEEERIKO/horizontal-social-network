@@ -5,7 +5,7 @@
 
 A diferencia de las redes sociales convencionales que priorizan el formato vertical (9:16), esta plataforma rompe el paradigma orientando toda la experiencia de usuario hacia el **formato horizontal (16:9)**. El objetivo es respetar la intención del director y la composición cinematográfica original, permitiendo el descubrimiento, carga y discusión de piezas de video en alta calidad dentro de una interfaz móvil de alto rendimiento.
 
----
+--- 
 
 ## 2. Ficha Técnica
 *   **Lenguaje de Programación:** [Kotlin 2.0.21](https://kotlinlang.org/) (JVM 11).
